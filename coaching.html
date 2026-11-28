@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>1:1 Coaching — John Jayne Training</title>
+    <meta
+      name="description"
+      content="Monthly 1:1 strength coaching for judo, grappling, and MMA. £100/month — apply to start."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="atmosphere" aria-hidden="true"></div>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html">John Jayne <span>Training</span></a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          Menu
+        </button>
+        <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="programs.html">Programs</a>
+          <a href="coaching.html" aria-current="page">Coaching</a>
+          <a href="faq.html">FAQ</a>
+          <a class="nav-cta" href="#apply">Apply</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page-hero">
+        <div class="hero-media" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="page-kicker">1:1 coaching</p>
+          <h1 class="page-title">Your program, reviewed every week.</h1>
+          <p class="page-lead">
+            For judo, grappling, and MMA athletes who want programming fitted to
+            their schedule, weight class, and next competition. £100/month,
+            all-inclusive.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#apply">Apply for coaching</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-inner split split-2">
+          <div class="reveal">
+            <h2 class="section-title">What's included</h2>
+            <ul>
+              <li>Personalised programming</li>
+              <li>Video review</li>
+              <li>Monthly call</li>
+              <li>Weekly review of each week's training</li>
+            </ul>
+            <p class="note">
+              Price: <strong style="color: var(--paper)">£100/month</strong> —
+              all-inclusive.
+            </p>
+          </div>
+          <div class="reveal">
+            <h2 class="section-title">How it works</h2>
+            <ol class="process">
+              <li>
+                <div>
+                  <strong>Apply</strong>
+                  <span
+                    >Goals, schedule, training, and competition plans.</span
+                  >
+                </div>
+              </li>
+              <li>
+                <div>
+                  <strong>Pay and kick off</strong>
+                  <span>Call plus where your program lives.</span>
+                </div>
+              </li>
+              <li>
+                <div>
+                  <strong>Train</strong>
+                  <span
+                    >Weekly review, video feedback, one call a month.</span
+                  >
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="apply">
+        <div class="section-inner">
+          <h2 class="section-title reveal">Apply for coaching</h2>
+          <p class="section-lead reveal">
+            Fill this out. John reviews applications before kickoff. Payment
+            link comes after approval.
+          </p>
+
+          <!-- Placeholder form: replace action with Tally / Google Form / Formspree URL -->
+          <form
+            class="form-shell reveal"
+            action="#apply-placeholder"
+            method="get"
+            aria-describedby="apply-note"
+          >
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                required
+              />
+            </div>
+            <div class="field">
+              <label for="sport">Sport</label>
+              <select id="sport" name="sport" required>
+                <option value="">Select</option>
+                <option>Judo</option>
+                <option>Grappling / BJJ</option>
+                <option>MMA</option>
+                <option>Wrestling</option>
+                <option>Other combat sport</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="goals"
+                >Goals, schedule, weight class, next competition</label
+              >
+              <textarea
+                id="goals"
+                name="goals"
+                required
+                placeholder="Briefly: what you want, how often you train, weight class, and any competition dates."
+              ></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">
+              Submit application
+            </button>
+            <p class="note" id="apply-note">
+              Form placeholder — point
+              <span class="placeholder-link">action</span> at a free form
+              (Tally, Google Forms, or Formspree) when ready. Do not collect
+              payment here; send a Stripe / Lemon Squeezy subscription link
+              after approval.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <p class="footer-brand">John Jayne Training</p>
+          <p class="footer-note">
+            Strength coaching for judo, grappling, and MMA.
+          </p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="about.html">About</a>
+          <a href="programs.html">Programs</a>
+          <a href="coaching.html">Coaching</a>
+          <a href="faq.html">FAQ</a>
+        </nav>
+      </div>
+      <p class="footer-legal">
+        Not medical advice. Train at your own risk. See a doctor if you have
+        injuries or are coming back from one.
+      </p>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
