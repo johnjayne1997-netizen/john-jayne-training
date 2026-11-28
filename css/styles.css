@@ -795,3 +795,101 @@ a:hover {
     animation: none;
   }
 }
+
+/* Casual preview gate — client-side only */
+html.is-gated,
+html.is-gated body {
+  overflow: hidden;
+  height: 100%;
+}
+
+html.is-gated body > *:not(#site-gate) {
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
+#site-gate {
+  display: none;
+}
+
+html.is-gated #site-gate {
+  display: flex;
+  visibility: visible !important;
+  pointer-events: auto !important;
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  align-items: center;
+  justify-content: center;
+  padding: var(--pad);
+  background:
+    radial-gradient(ellipse 70% 50% at 50% 0%, rgba(139, 30, 45, 0.28), transparent 55%),
+    var(--ink);
+}
+
+.site-gate-panel {
+  width: min(100%, 22rem);
+  display: grid;
+  gap: 0.65rem;
+}
+
+.site-gate-brand {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  letter-spacing: 0.06em;
+  color: var(--paper);
+  margin: 0 0 0.35rem;
+  line-height: 1;
+}
+
+.site-gate-brand span {
+  color: var(--crimson-bright);
+}
+
+.site-gate-title {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  letter-spacing: 0.05em;
+  color: var(--paper);
+  margin: 0;
+  font-weight: 400;
+}
+
+.site-gate-note {
+  margin: 0 0 0.5rem;
+  color: var(--fog);
+  font-size: 0.95rem;
+}
+
+.site-gate-label {
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--fog);
+}
+
+.site-gate-input {
+  width: 100%;
+  padding: 0.75rem 0.85rem;
+  background: var(--ink-2);
+  border: 1px solid var(--line);
+  color: var(--paper);
+  font-family: var(--font-body);
+  font-size: 1rem;
+}
+
+.site-gate-input:focus {
+  outline: 2px solid var(--crimson);
+  outline-offset: 1px;
+}
+
+.site-gate-error {
+  margin: 0;
+  color: var(--crimson-bright);
+  font-size: 0.9rem;
+}
+
+.site-gate-submit {
+  margin-top: 0.35rem;
+  justify-self: start;
+}

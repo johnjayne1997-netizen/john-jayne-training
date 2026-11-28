@@ -14,6 +14,10 @@ Static MVP site for **John Jayne Training** — online strength coaching for jud
 
 Plain HTML/CSS/JS. Hosted on **GitHub Pages** (free). Payment (Stripe / Lemon Squeezy) and the coaching apply form are placeholders until John wires live links.
 
+## Preview gate
+
+The live site uses a simple client-side passphrase gate (casual privacy only — not real security). Passphrase is **case-sensitive**: `Mocha`. Unlock is stored in `sessionStorage` for the tab.
+
 ## Local preview
 
 ```bash

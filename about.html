@@ -2,6 +2,17 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <script>
+      (function () {
+        try {
+          if (sessionStorage.getItem("jjt_unlocked") !== "1") {
+            document.documentElement.classList.add("is-gated");
+          }
+        } catch (err) {
+          document.documentElement.classList.add("is-gated");
+        }
+      })();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>About — John Jayne Training</title>
     <meta
