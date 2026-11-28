@@ -6,8 +6,8 @@
   --mist: #d8ddd6;
   --fog: #9aa39a;
   --paper: #f4f6f2;
-  --copper: #d4893a;
-  --copper-hot: #efab55;
+  --crimson: #e25555;
+  --crimson-hot: #f27575;
   --mat: #2f6b4f;
   --mat-dim: #1e4634;
   --line: rgba(244, 246, 242, 0.12);
@@ -46,7 +46,7 @@ img {
 }
 
 a {
-  color: var(--copper-hot);
+  color: var(--crimson-hot);
   text-decoration-thickness: 1px;
   text-underline-offset: 0.18em;
 }
@@ -63,7 +63,7 @@ a:hover {
   pointer-events: none;
   background:
     radial-gradient(ellipse 90% 55% at 15% -10%, rgba(47, 107, 79, 0.28), transparent 55%),
-    radial-gradient(ellipse 70% 50% at 90% 10%, rgba(212, 137, 58, 0.14), transparent 50%),
+    radial-gradient(ellipse 70% 50% at 90% 10%, rgba(226, 85, 85, 0.14), transparent 50%),
     radial-gradient(ellipse 60% 40% at 50% 100%, rgba(30, 70, 52, 0.35), transparent 55%),
     linear-gradient(165deg, #0b0d0c 0%, #101512 45%, #0b0d0c 100%);
 }
@@ -82,7 +82,7 @@ a:hover {
   position: absolute;
   left: -999px;
   top: 0;
-  background: var(--copper);
+  background: var(--crimson);
   color: var(--ink);
   padding: 0.5rem 1rem;
   z-index: 100;
@@ -123,11 +123,11 @@ a:hover {
 }
 
 .brand:hover {
-  color: var(--copper-hot);
+  color: var(--crimson-hot);
 }
 
 .brand span {
-  color: var(--copper);
+  color: var(--crimson);
 }
 
 .nav-toggle {
@@ -163,21 +163,21 @@ a:hover {
 }
 
 .nav a[aria-current="page"] {
-  box-shadow: inset 0 -2px 0 var(--copper);
+  box-shadow: inset 0 -2px 0 var(--crimson);
 }
 
 .nav-cta {
   display: inline-flex;
   align-items: center;
   padding: 0.45rem 0.9rem;
-  border: 1px solid var(--copper);
-  color: var(--copper-hot) !important;
+  border: 1px solid var(--crimson);
+  color: var(--crimson-hot) !important;
   text-decoration: none !important;
   transition: background 0.25s var(--ease), color 0.25s var(--ease);
 }
 
 .nav-cta:hover {
-  background: var(--copper);
+  background: var(--crimson);
   color: var(--ink) !important;
 }
 
@@ -238,12 +238,12 @@ a:hover {
 }
 
 .btn-primary {
-  background: var(--copper);
+  background: var(--crimson);
   color: var(--ink);
 }
 
 .btn-primary:hover {
-  background: var(--copper-hot);
+  background: var(--crimson-hot);
   color: var(--ink);
 }
 
@@ -303,7 +303,7 @@ a:hover {
   width: min(55vw, 36rem);
   height: min(70vh, 40rem);
   background:
-    radial-gradient(ellipse at 40% 30%, rgba(212, 137, 58, 0.25), transparent 55%),
+    radial-gradient(ellipse at 40% 30%, rgba(226, 85, 85, 0.25), transparent 55%),
     linear-gradient(145deg, transparent 30%, rgba(47, 107, 79, 0.4) 55%, transparent 80%);
   clip-path: polygon(35% 0%, 100% 15%, 85% 100%, 10% 85%, 0% 25%);
   opacity: 0.9;
@@ -354,7 +354,7 @@ a:hover {
 }
 
 .hero-brand .accent {
-  color: var(--copper);
+  color: var(--crimson);
   display: block;
 }
 
@@ -394,7 +394,7 @@ a:hover {
   font-family: var(--font-display);
   letter-spacing: 0.18em;
   font-size: 0.95rem;
-  color: var(--copper);
+  color: var(--crimson);
   margin: 0 0 0.65rem;
 }
 
@@ -478,7 +478,7 @@ a:hover {
   font-family: var(--font-display);
   font-size: 1.5rem;
   letter-spacing: 0.04em;
-  color: var(--copper-hot);
+  color: var(--crimson-hot);
 }
 
 .offer-tag {
@@ -519,7 +519,7 @@ a:hover {
 .placeholder-link {
   font-family: ui-monospace, "SF Mono", Menlo, monospace;
   font-size: 0.85em;
-  color: var(--copper-hot);
+  color: var(--crimson-hot);
 }
 
 /* Bio strip */
@@ -550,7 +550,7 @@ a:hover {
   letter-spacing: 0.05em;
   color: var(--paper);
   padding-left: 1rem;
-  border-left: 3px solid var(--copper);
+  border-left: 3px solid var(--crimson);
 }
 
 /* Process steps */
@@ -576,7 +576,7 @@ a:hover {
   font-family: var(--font-display);
   font-size: 1.75rem;
   letter-spacing: 0.04em;
-  color: var(--copper);
+  color: var(--crimson);
   line-height: 1;
 }
 
@@ -654,7 +654,7 @@ a:hover {
 .form-shell input:focus,
 .form-shell textarea:focus,
 .form-shell select:focus {
-  outline: 2px solid var(--copper);
+  outline: 2px solid var(--crimson);
   outline-offset: 1px;
 }
 
@@ -713,7 +713,7 @@ a:hover {
 }
 
 .footer-nav a:hover {
-  color: var(--copper-hot);
+  color: var(--crimson-hot);
 }
 
 .footer-legal {
