@@ -7,7 +7,7 @@ Static MVP site for **John Jayne Training** — online strength coaching for jud
 - Home
 - About
 - Programs (Beginning Strength for sale; Competition Strength coming soon)
-- Coaching (£100/mo apply)
+- Coaching (£100/month apply)
 - FAQ
 
 ## Stack
