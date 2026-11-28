@@ -6,9 +6,9 @@
   --mist: #d8ddd6;
   --fog: #9aa39a;
   --paper: #f4f6f2;
-  --crimson: #8b1e2d;
-  --crimson-hot: #a83242;
-  --crimson-bright: #c95262;
+  --crimson: #f70d1a;
+  --crimson-hot: #ff2e38;
+  --crimson-bright: #ff5c65;
   --mat: #2f6b4f;
   --mat-dim: #1e4634;
   --line: rgba(244, 246, 242, 0.12);
@@ -64,7 +64,7 @@ a:hover {
   pointer-events: none;
   background:
     radial-gradient(ellipse 90% 55% at 15% -10%, rgba(47, 107, 79, 0.28), transparent 55%),
-    radial-gradient(ellipse 70% 50% at 90% 10%, rgba(139, 30, 45, 0.18), transparent 50%),
+    radial-gradient(ellipse 70% 50% at 90% 10%, rgba(247, 13, 26, 0.18), transparent 50%),
     radial-gradient(ellipse 60% 40% at 50% 100%, rgba(30, 70, 52, 0.35), transparent 55%),
     linear-gradient(165deg, #0b0d0c 0%, #101512 45%, #0b0d0c 100%);
 }
@@ -84,7 +84,7 @@ a:hover {
   left: -999px;
   top: 0;
   background: var(--crimson);
-  color: var(--paper);
+  color: var(--ink);
   padding: 0.5rem 1rem;
   z-index: 100;
 }
@@ -179,7 +179,7 @@ a:hover {
 
 .nav-cta:hover {
   background: var(--crimson);
-  color: var(--paper) !important;
+  color: var(--ink) !important;
 }
 
 @media (max-width: 760px) {
@@ -240,12 +240,12 @@ a:hover {
 
 .btn-primary {
   background: var(--crimson);
-  color: var(--paper);
+  color: var(--ink);
 }
 
 .btn-primary:hover {
   background: var(--crimson-hot);
-  color: var(--paper);
+  color: var(--ink);
 }
 
 .btn-ghost {
@@ -304,7 +304,7 @@ a:hover {
   width: min(55vw, 36rem);
   height: min(70vh, 40rem);
   background:
-    radial-gradient(ellipse at 40% 30%, rgba(139, 30, 45, 0.32), transparent 55%),
+    radial-gradient(ellipse at 40% 30%, rgba(247, 13, 26, 0.32), transparent 55%),
     linear-gradient(145deg, transparent 30%, rgba(47, 107, 79, 0.4) 55%, transparent 80%);
   clip-path: polygon(35% 0%, 100% 15%, 85% 100%, 10% 85%, 0% 25%);
   opacity: 0.9;
@@ -823,7 +823,7 @@ html.is-gated #site-gate {
   justify-content: center;
   padding: var(--pad);
   background:
-    radial-gradient(ellipse 70% 50% at 50% 0%, rgba(139, 30, 45, 0.28), transparent 55%),
+    radial-gradient(ellipse 70% 50% at 50% 0%, rgba(247, 13, 26, 0.28), transparent 55%),
     var(--ink);
 }
 
