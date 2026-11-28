@@ -1,6 +1,6 @@
 # John Jayne Training
 
-Static MVP site for **John Jayne Training** — online strength coaching for judo, grappling, and MMA.
+Static MVP site for **John Jayne Training** — online strength coaching for judo, wrestling, grappling, and MMA.
 
 ## Pages
 
