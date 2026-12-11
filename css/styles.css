@@ -416,6 +416,58 @@ a:hover {
   font-size: 1.1rem;
 }
 
+/* Portrait */
+.about-hero {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+}
+
+.portrait {
+  margin: 0;
+  width: 100%;
+  max-width: 22rem;
+  border: 1px solid var(--line);
+  border-bottom: 4px solid var(--crimson);
+  box-shadow: 0 1.25rem 2.5rem var(--shadow);
+  background: var(--ink-2);
+}
+
+.portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.portrait-sm {
+  max-width: 14rem;
+}
+
+.bio-with-portrait {
+  display: grid;
+  gap: 1.75rem;
+  align-items: center;
+}
+
+@media (min-width: 800px) {
+  .about-hero {
+    grid-template-columns: minmax(0, 1fr) minmax(16rem, 22rem);
+    gap: 3rem;
+  }
+
+  .about-hero .portrait {
+    justify-self: end;
+  }
+
+  .bio-with-portrait {
+    grid-template-columns: 14rem minmax(0, 1fr);
+    gap: 2.5rem;
+  }
+}
+
 /* Sections */
 .section {
   padding: clamp(2.5rem, 6vh, 4.5rem) var(--pad);
