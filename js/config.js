@@ -18,7 +18,7 @@ window.JJT_CONFIG = {
     beginningStrength: "",
   },
   apply: {
-    formEndpoint: "",
+    formEndpoint: "https://formspree.io/f/mbgyggjz",
     email: "",
   },
 };
