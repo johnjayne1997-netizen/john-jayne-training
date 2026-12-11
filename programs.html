@@ -99,20 +99,19 @@
               <li>3 day a week program</li>
               <li>Session plan and progressions</li>
             </ul>
-            <!-- Placeholder: replace href with Stripe or Lemon Squeezy checkout URL -->
             <a
               class="btn btn-primary"
               id="buy-beginning"
-              href="#buy-placeholder"
+              href="#beginning"
+              data-checkout="beginningStrength"
+              data-pending-label="Checkout opening soon"
               aria-describedby="buy-note"
             >
               Buy Beginning Strength for Grappling — £40
             </a>
             <p class="note" id="buy-note">
-              Payment link placeholder — replace
-              <span class="placeholder-link">#buy-placeholder</span> with your
-              Stripe or Lemon Squeezy checkout URL when ready. After purchase,
-              the PDF is delivered by email.
+              Secure one-time payment of £40. After payment you get your PDF
+              download link on the confirmation screen and by email.
             </p>
           </article>
 
@@ -206,6 +205,7 @@
       </p>
     </footer>
 
+    <script src="js/config.js"></script>
     <script src="js/main.js"></script>
   </body>
 </html>

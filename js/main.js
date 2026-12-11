@@ -94,6 +94,22 @@
     });
   }
 
+  var checkout = (window.JJT_CONFIG && window.JJT_CONFIG.checkout) || {};
+  document.querySelectorAll("[data-checkout]").forEach(function (btn) {
+    var url = checkout[btn.getAttribute("data-checkout")];
+    if (url && /^https:\/\//.test(url)) {
+      btn.href = url;
+      btn.rel = "noopener";
+      return;
+    }
+    btn.classList.add("btn-disabled");
+    btn.setAttribute("aria-disabled", "true");
+    btn.setAttribute("tabindex", "-1");
+    btn.removeAttribute("href");
+    var pending = btn.getAttribute("data-pending-label");
+    if (pending) btn.textContent = pending;
+  });
+
   if ("IntersectionObserver" in window) {
     var observer = new IntersectionObserver(
       function (entries) {
