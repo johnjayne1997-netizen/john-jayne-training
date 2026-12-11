@@ -19,6 +19,6 @@ window.JJT_CONFIG = {
   },
   apply: {
     formEndpoint: "https://formspree.io/f/mbgyggjz",
-    email: "",
+    email: "johnjaynejudo@gmail.com",
   },
 };
