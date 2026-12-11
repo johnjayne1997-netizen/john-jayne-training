@@ -446,6 +446,10 @@ a:hover {
   max-width: 14rem;
 }
 
+.about-hero .portrait {
+  max-width: 11rem;
+}
+
 .bio-with-portrait {
   display: grid;
   gap: 1.75rem;
@@ -454,11 +458,12 @@ a:hover {
 
 @media (min-width: 800px) {
   .about-hero {
-    grid-template-columns: minmax(0, 1fr) minmax(16rem, 22rem);
-    gap: 3rem;
+    grid-template-columns: minmax(0, 1fr) 12.5rem;
+    gap: 2.5rem;
   }
 
   .about-hero .portrait {
+    max-width: 12.5rem;
     justify-self: end;
   }
 
