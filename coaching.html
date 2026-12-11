@@ -120,13 +120,17 @@
             link comes after approval.
           </p>
 
-          <!-- Placeholder form: replace action with Tally / Google Form / Formspree URL -->
           <form
             class="form-shell reveal"
-            action="#apply-placeholder"
-            method="get"
-            aria-describedby="apply-note"
+            id="apply-form"
+            method="post"
+            aria-describedby="apply-status"
           >
+            <input type="hidden" name="_subject" value="New coaching application" />
+            <div class="field-trap" aria-hidden="true">
+              <label for="apply-gotcha">Leave this empty</label>
+              <input id="apply-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off" />
+            </div>
             <div class="field">
               <label for="name">Name</label>
               <input id="name" name="name" type="text" autocomplete="name" required />
@@ -140,6 +144,24 @@
                 autocomplete="email"
                 required
               />
+            </div>
+            <div class="field">
+              <label for="whatsapp">WhatsApp number</label>
+              <input
+                id="whatsapp"
+                name="whatsapp"
+                type="tel"
+                autocomplete="tel"
+                inputmode="tel"
+                placeholder="+44 7700 900123"
+                pattern="\+?[0-9\s\-\(\)]{7,20}"
+                title="Phone number with country code, e.g. +44 7700 900123"
+                aria-describedby="whatsapp-hint"
+                required
+              />
+              <p class="field-hint" id="whatsapp-hint">
+                Include your country code, e.g. +44 for the UK.
+              </p>
             </div>
             <div class="field">
               <label for="sport">Sport</label>
@@ -166,13 +188,7 @@
             <button class="btn btn-primary" type="submit">
               Submit application
             </button>
-            <p class="note" id="apply-note">
-              Form placeholder — point
-              <span class="placeholder-link">action</span> at a free form
-              (Tally, Google Forms, or Formspree) when ready. Do not collect
-              payment here; send a Stripe / Lemon Squeezy subscription link
-              after approval.
-            </p>
+            <p class="note form-status" id="apply-status" role="status" aria-live="polite"></p>
           </form>
         </div>
       </section>
@@ -199,6 +215,7 @@
       </p>
     </footer>
 
+    <script src="js/config.js"></script>
     <script src="js/main.js"></script>
   </body>
 </html>

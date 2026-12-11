@@ -12,7 +12,21 @@ Static MVP site for **John Jayne Training** — online strength coaching for jud
 
 ## Stack
 
-Plain HTML/CSS/JS. Hosted on **GitHub Pages** (free). Checkout URLs live in `js/config.js`. The coaching apply form is still a placeholder.
+Plain HTML/CSS/JS. Hosted on **GitHub Pages** (free). Checkout URLs and the coaching form endpoint live in `js/config.js`.
+
+## Receiving coaching applications
+
+The apply form on `coaching.html` asks for name, email, WhatsApp number (with country code), sport, and goals. GitHub Pages can't run a server, so submissions go through **Formspree** (free: 50 submissions/month), which emails each application to you.
+
+1. Go to [formspree.io](https://formspree.io), sign up free with the inbox you want applications in, and verify that email.
+2. **+ New form** → name it `Coaching applications` → send to that email → **Create**.
+3. Copy the form endpoint (`https://formspree.io/f/xxxxxxxx`).
+4. In `js/config.js` set `apply.formEndpoint` to that URL and `apply.email` to your inbox (shown to applicants only if sending fails). Commit and push to `main`.
+5. Submit a test application on the live site. Formspree may ask you to confirm the first submission — click the link in its email.
+
+Applicants' email is set as reply-to, so you can reply straight from your inbox. Submissions are also listed in the Formspree dashboard.
+
+If `apply.formEndpoint` is empty but `apply.email` is set, the form opens the applicant's email app addressed to you instead (less reliable). With both empty, the form is disabled and says "Applications aren't connected yet."
 
 ## Selling Beginning Strength (£40)
 

@@ -110,6 +110,97 @@
     if (pending) btn.textContent = pending;
   });
 
+  var applyForm = document.getElementById("apply-form");
+  if (applyForm) {
+    var applyConfig = (window.JJT_CONFIG && window.JJT_CONFIG.apply) || {};
+    var endpoint = /^https:\/\//.test(applyConfig.formEndpoint || "")
+      ? applyConfig.formEndpoint
+      : "";
+    var inbox = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(applyConfig.email || "")
+      ? applyConfig.email
+      : "";
+    var status = document.getElementById("apply-status");
+    var submit = applyForm.querySelector('button[type="submit"]');
+
+    var setStatus = function (text, state) {
+      status.textContent = text;
+      status.setAttribute("data-state", state || "");
+    };
+
+    var mailtoHref = function () {
+      var data = new FormData(applyForm);
+      var lines = [
+        "Name: " + (data.get("name") || ""),
+        "Email: " + (data.get("email") || ""),
+        "WhatsApp: " + (data.get("whatsapp") || ""),
+        "Sport: " + (data.get("sport") || ""),
+        "",
+        "Goals, schedule, weight class, next competition:",
+        data.get("goals") || "",
+      ];
+      return (
+        "mailto:" +
+        inbox +
+        "?subject=" +
+        encodeURIComponent("Coaching application — " + (data.get("name") || "")) +
+        "&body=" +
+        encodeURIComponent(lines.join("\n"))
+      );
+    };
+
+    if (!endpoint && !inbox) {
+      submit.disabled = true;
+      submit.classList.add("btn-disabled");
+      submit.setAttribute("aria-disabled", "true");
+      setStatus(
+        "Applications aren't connected yet. Check back soon.",
+        "offline"
+      );
+    }
+
+    applyForm.addEventListener("submit", function (event) {
+      event.preventDefault();
+      if (applyForm.querySelector('[name="_gotcha"]').value) return;
+
+      if (!endpoint) {
+        if (!inbox) return;
+        window.location.href = mailtoHref();
+        setStatus(
+          "Your email app should open with your application. Press send to reach John.",
+          "ok"
+        );
+        return;
+      }
+
+      submit.disabled = true;
+      setStatus("Sending…", "");
+      fetch(endpoint, {
+        method: "POST",
+        body: new FormData(applyForm),
+        headers: { Accept: "application/json" },
+      })
+        .then(function (res) {
+          if (!res.ok) throw new Error("HTTP " + res.status);
+          applyForm.reset();
+          setStatus(
+            "Application sent. John will reply by email or WhatsApp.",
+            "ok"
+          );
+        })
+        .catch(function () {
+          setStatus(
+            inbox
+              ? "Couldn't send. Try again, or email " + inbox + "."
+              : "Couldn't send. Please try again in a minute.",
+            "error"
+          );
+        })
+        .then(function () {
+          submit.disabled = false;
+        });
+    });
+  }
+
   if ("IntersectionObserver" in window) {
     var observer = new IntersectionObserver(
       function (entries) {

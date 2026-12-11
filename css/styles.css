@@ -722,6 +722,35 @@ a:hover {
   resize: vertical;
 }
 
+.form-shell .field-hint {
+  font-size: 0.85rem;
+  color: var(--fog);
+  margin: 0.35rem 0 0;
+}
+
+.form-shell .field-trap {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.form-status:empty {
+  display: none;
+}
+
+.form-status[data-state="ok"] {
+  color: var(--paper);
+  border-left: 3px solid var(--crimson);
+  padding-left: 0.75rem;
+}
+
+.form-status[data-state="error"],
+.form-status[data-state="offline"] {
+  color: var(--crimson-bright);
+}
+
 /* Footer */
 .site-footer {
   margin-top: 2rem;
